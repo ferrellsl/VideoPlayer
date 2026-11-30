@@ -33,6 +33,8 @@ Support: This build is shared as-is, for anyone it’s useful to. I can’t prov
 
 If you use a SiliconDust tuner just activate the bundled Direct-Tuner-PVR Add-On in Kodi's Add-Ons section and Kodi will automatically find your tuner, no need to install or configure  NextPVR or another DVR back-end at all. If you want unattended recording ability using the Direct-Tuner-PVR add-on,  install the Direct-Tuner-Recorder service ( found here:  https://github.com/ferrellsl/Direct-Tuner-Recorder ) on the the PC where you want to store your recordings first and Kodi will find it provided you've enabled the Direct-Tuner-PVR Add-On.  The Direct-Tuner-PVR add-on will also use your SiliconDust tuner's EPG guide data if you don't specify an XMLTV file but will happily use XMLTV files created by Schedules Direct or Zap2XML. Just point the Add-On to where it's located.
 
+If you want a really comprehensive EPG guide, use OneGuide ( https://github.com/ferrellsl/OneGuide ).  It runs as a background service and builds an XMLTV guide file using your Gracenote credentials and the guide data from your HDHomeRun tuner to build a single XMLTV file that includes cover art and extended meta data.  To create a Gracenote account, go here: https://tvlistings.gracenote.com/grid-affiliates.html?aid=orbebb and create an account and give Gracenote your zip code so that you have a channel-lineup that OneGuide can use. 
+
 If you're looking for a version of ffmpeg that supprts AC-4 audio, go here: https://github.com/ferrellsl/ffmpeg-ac4
 
 
